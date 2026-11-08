@@ -276,7 +276,8 @@ async def publicar_votacoes_reacoes(guild: discord.Guild, canal_id: int | None =
 
     await canal.send(
         f"# {data}\n"
-        "Vota conforme a tua disponibilidade."
+        "Vota conforme a tua disponibilidade.\n"
+        "@everyone"
     )
 
     for horario in HORARIOS:
